@@ -46,7 +46,3 @@ Kafka, Docker, and Cloud technologies
  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------
  
 📫 Let’s Connect
- 
-💼 [LinkedIn](https://www.linkedin.com/in/hrithik-kumar-bb408b252/)
- 
-📧 ritikyadaw9@gmail.com
