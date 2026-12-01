@@ -1,4 +1,4 @@
-👋 Hi, I’m Hrithik Kumar
+👋 Hi, I’m sarkar 
  
 🎓 Completed B.Tech in Electronics & Communication Engineering from NIT Mizoram
 💻 Passionate about Backend Development, Microservices, and Problem Solving
